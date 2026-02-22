@@ -1,0 +1,152 @@
+/* ============================= */
+/* ===== Page Container ===== */
+/* ============================= */
+
+.page-container {
+  padding: 24px 32px;
+}
+
+/* ============================= */
+/* ===== Title ===== */
+/* ============================= */
+
+.discharge-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #1e293b;
+}
+
+/* ============================= */
+/* ===== Tabs ===== */
+/* ============================= */
+
+.discharge-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.tab {
+  padding: 8px 16px;
+  border-radius: 6px;
+  background: #f1f5f9;
+  color: #334155;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.tab.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* ============================= */
+/* ===== Card ===== */
+/* ============================= */
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+/* ============================= */
+/* ===== Discharge List ===== */
+/* ============================= */
+
+.patient-item {
+  padding: 14px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.patient-item:last-child {
+  border-bottom: none;
+}
+
+.patient-name {
+  font-weight: 600;
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: #1e293b;
+}
+
+.patient-meta {
+  font-size: 13px;
+  color: #475569;
+  margin-bottom: 4px;
+}
+
+/* ============================= */
+/* ===== Form Card ===== */
+/* ============================= */
+
+.form-card {
+  max-width: 420px;
+  margin: 20px auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.form-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.form-input {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 13px;
+  margin-bottom: 12px;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.primary-btn {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+  font-size: 13px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.primary-btn:hover {
+  background: #1e40af;
+}
+.patient-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.delete-btn {
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #fecaca;
+}
